@@ -2,7 +2,7 @@ export const profile = {
   name: "Bintang Samudro",
   email: "samudrobintang10@gmail.com",
   linkedin: "https://www.linkedin.com/in/bintang-samudro/",
-  twitter: "https://twitter.com/samudro_bintang",
+  whatsapp: "https://wa.me/6282221737014",
   instagram: "https://www.instagram.com/bintang_samudro/",
 };
 
@@ -23,7 +23,7 @@ export const navItems = [
 export const stats = [
   { value: "4+", label: "years building software" },
   { value: "3.65", label: "GPA, Cum Laude at UI" },
-  { value: "#3", label: "of 24 in bank bjb IT program" },
+  { value: "#3", label: "of 24 in bank bjb Management Trainee Program" },
   { value: "AWS", label: "Certified Cloud Practitioner" },
 ];
 
@@ -76,8 +76,8 @@ export const about = {
   tagline:
     "Banking-grade engineering, now available for your project.",
   paragraphs: [
-    "I'm an IT Switching Engineer at bank bjb. I develop and enhance the Way4 switching application behind ATM, CRM, EDC, and Mobile Banking transactions, and integrate it with middleware and national networks like Rintis, Jalin, and Artajasa. My daily work covers ISO 8583, HSM and key management, and troubleshooting live transactions, so I treat reliability and security as defaults.",
-    "Before that, I ranked 3rd of 24 in bank bjb's IT Development Program, where my team built BJB-CIRS, a corporate prospecting and product recommendation platform, with React, Flask, FastAPI, and AWS. I've also worked as a system analyst at Bank Syariah Indonesia and Vesperia, and as a front-end developer at Teman Startup. That mix lets me take a project from requirements and design through code, testing, and delivery.",
+    "I'm an IT Switching Engineer working on payment systems for banking. I develop and enhance the switching application behind ATM, CRM, EDC, and Mobile Banking transactions, and integrate it with middleware and national payment networks. My daily work covers ISO 8583, HSM and key management, and troubleshooting live transactions, so I treat reliability and security as defaults.",
+    "Before that, I ranked 3rd of 24 in a bank IT development program, where my team built an AI-powered corporate prospecting platform with React, Flask, FastAPI, and AWS. I've also worked as a system analyst in banking and software consulting, and as a front-end developer at a startup. That mix lets me take a project from requirements and design through code, testing, and delivery.",
     "Need a website, a web app, or someone to turn a rough idea into a clear spec? I'd like to hear about it.",
   ],
 };

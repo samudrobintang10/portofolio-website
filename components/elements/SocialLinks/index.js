@@ -1,12 +1,12 @@
 import Image from "next/image";
 import BintangEmail from "/public/images/bintang_email.svg";
-import BintangTwitter from "/public/images/bintang_twitter.svg";
+import BintangWhatsapp from "/public/images/bintang_whatsapp.svg";
 import BintangInstagram from "/public/images/bintang_instagram.svg";
 import BintangLinkedin from "/public/images/bintang_linkedin.svg";
 import { profile } from "../../../data/content";
 
 const links = [
-  { label: "Twitter", href: profile.twitter, icon: BintangTwitter },
+  { label: "WhatsApp", href: profile.whatsapp, icon: BintangWhatsapp },
   { label: "Instagram", href: profile.instagram, icon: BintangInstagram },
   { label: "LinkedIn", href: profile.linkedin, icon: BintangLinkedin },
   { label: "Email", href: `mailto:${profile.email}`, icon: BintangEmail },

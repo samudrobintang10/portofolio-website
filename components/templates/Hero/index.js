@@ -57,12 +57,12 @@ export default function Hero() {
             </div>
             <Reveal delay={400}>
               <p className="font-nunito font-normal text-sm leading-6 mb-6 lg:text-base lg:leading-7">
-                I build web apps that are fast, secure, and built to last. At
-                bank bjb I engineer the payment switching system behind 1,700+
-                ATM and CRM terminals, where every transaction has to be
-                reliable. I bring that same standard to your project, with clean
-                React and Next.js frontends, solid backends in Java, Python, and
-                Golang, and clear requirements from day one.
+                I build web apps that are fast, secure, and built to last. My
+                day job is engineering payment switching systems for banking,
+                where every transaction has to be reliable. I bring that same
+                standard to your project, with clean React and Next.js
+                frontends, solid backends in Java, Python, and Golang, and clear
+                requirements from day one.
               </p>
             </Reveal>
             <Reveal delay={500}>
@@ -123,7 +123,7 @@ export default function Hero() {
                 className="absolute z-10 top-[34%] -right-3 sm:-right-8 lg:-right-14 animate-float rounded-full border-2 border-black bg-primary-brown px-3 py-1.5 font-nunito text-xs lg:text-sm font-bold text-black shadow-[3px_3px_0_0_#000] whitespace-nowrap"
                 style={{ animationDelay: "-2s" }}
               >
-                🏦 bank bjb
+                🔐 Payment Systems
               </span>
               <span
                 className="absolute z-10 bottom-[6%] -left-2 sm:-left-6 lg:-left-10 animate-float rounded-full border-2 border-black bg-secondary-light px-3 py-1.5 font-nunito text-xs lg:text-sm font-bold text-primary-main shadow-[3px_3px_0_0_#000] whitespace-nowrap"
