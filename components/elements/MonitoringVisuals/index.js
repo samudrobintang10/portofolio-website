@@ -91,7 +91,7 @@ export function ArchitectureDiagram() {
     "EDC bjb BiSA!",
     "EDC UMKM · Cash Pick Up",
     "EDC Merchant",
-    "Digi bank bjb *",
+    "DIGI bank bjb (M-Banking) *",
   ];
   const switchers = ["PRIMA", "LINK", "ATM BERSAMA"];
 
@@ -112,7 +112,7 @@ export function ArchitectureDiagram() {
         <Box key={label} x={40} y={76 + i * 56} w={190} h={42} text={label} size={label.length > 16 ? 12.5 : 14} fill={C.cream} />
       ))}
       <text x={22} y={400} fontFamily={SANS} fontSize="11" fill={C.navy}>
-        * Digi enters through middleware first
+        * DIGI enters through middleware first
       </text>
       <line x1={250} y1={230} x2={374} y2={230} {...arrow} />
 
