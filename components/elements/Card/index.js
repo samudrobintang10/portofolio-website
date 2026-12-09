@@ -1,19 +1,9 @@
-import Image from "next/image";
-
-export default function Card({ image, title, desc }) {
+export default function Card({ icon, title, desc }) {
   return (
-    <div className="card py-6 lg:py-12 px-11 bg-secondary-light rounded-2xl border border-black grid gap-y-8 w-72 sm:w-full">
-      <div className="px-10 lg:px-10 xl:px-16 pt-6 md:px-12 sm:px-8 ">
-        <Image
-          src={image}
-          alt="image-placholder"
-          layout="responsive"
-          objectFit="cover"
-          width={150}
-          height={178}
-        />
+    <div className="card lift group h-full py-6 lg:py-10 px-8 lg:px-11 bg-secondary-light rounded-2xl border border-black grid gap-y-6 w-72 sm:w-full">
+      <div className="mx-auto h-36 w-36 lg:h-40 lg:w-40 transition-transform duration-500 group-hover:-rotate-3 group-hover:scale-105">
+        {icon}
       </div>
-
       <div className="grid gap-y-4">
         <h4 className="font-nunito font-bold text-2xl text-primary-main text-center">
           {title}

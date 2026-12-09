@@ -1,34 +1,30 @@
 import Card from "../../elements/Card";
-import ImageLearning from "/public/images/learning-by-doing.png";
-import ImageLive from "/public/images/live-to-code.png";
-import ImageBugs from "/public/images/any-bugs.png";
+import Reveal from "../../elements/Reveal";
+import SectionTitle from "../../elements/SectionTitle";
+import {
+  CodeIllustration,
+  LearningIllustration,
+  BugIllustration,
+} from "../../elements/WorkIllustrations";
+import { workflow } from "../../../data/content";
+
+const icons = [
+  <CodeIllustration key="code" />,
+  <LearningIllustration key="learning" />,
+  <BugIllustration key="bug" />,
+];
 
 export default function Dreamer() {
   return (
-    <div className="dreamer container-page grid gap-y-6 lg:gap-y-16 mb-16 lg:mb-36">
-      <h2 className=" font-bebasNeue font-normal text-4xl text-black tracking-wider lg:text-center">
-        FRONT-END WEB DEVELOPER DREAMER
-      </h2>
+    <section className="dreamer container-page mb-16 lg:mb-28">
+      <SectionTitle title="HOW I WORK" />
       <div className="row-card grid md:grid-cols-2 lg:grid-cols-3 gap-6 justify-center sm:px-36 md:px-0">
-        <Card
-          image={ImageLive}
-          title="Live to code"
-          desc="Writing code has already 
-become one of my passions !"
-        />
-        <Card
-          image={ImageLearning}
-          title="Learning by doing"
-          desc="Doing practice is a thousand times 
-better than just listening to theory"
-        />
-        <Card
-          image={ImageBugs}
-          title="Any bugs? hit it"
-          desc="I'm not afraid of bugs, 
-we have to get rid of them!"
-        />
+        {workflow.map((item, index) => (
+          <Reveal key={item.title} delay={index * 150} direction="zoom">
+            <Card icon={icons[index]} title={item.title} desc={item.desc} />
+          </Reveal>
+        ))}
       </div>
-    </div>
+    </section>
   );
 }
