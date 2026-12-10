@@ -16,6 +16,10 @@ import {
   HrisLeaveMockup,
   HrisArchitecture,
 } from "../../elements/HrisVisuals";
+import {
+  LelangkuScreens,
+  LelangkuArchitecture,
+} from "../../elements/LelangkuVisuals";
 import { projects } from "../../../data/content";
 
 // Visual components that projects in data/content.js can reference by key.
@@ -29,6 +33,8 @@ const visualRegistry = {
   hrisEmployee: HrisEmployeeMockup,
   hrisLeave: HrisLeaveMockup,
   hrisArchitecture: HrisArchitecture,
+  lelangkuScreens: LelangkuScreens,
+  lelangkuArchitecture: LelangkuArchitecture,
 };
 
 function Tags({ tags }) {
@@ -62,9 +68,21 @@ function FeaturedProject({ project }) {
               {project.period} | {project.role}
             </p>
           </div>
-          <h3 className="font-nunito font-bold text-2xl lg:text-3xl text-primary-main">
-            {project.title}
-          </h3>
+          <div className="flex flex-wrap items-center gap-4">
+            <h3 className="font-nunito font-bold text-2xl lg:text-3xl text-primary-main">
+              {project.title}
+            </h3>
+            {project.link && (
+              <a
+                href={project.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 rounded-lg border border-black bg-primary-brown px-4 py-1.5 font-nunito text-sm font-bold text-black transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[4px_4px_0_0_#000]"
+              >
+                Live demo <span aria-hidden="true">↗</span>
+              </a>
+            )}
+          </div>
           <p className="font-pangolin text-base lg:text-lg text-black max-w-3xl">
             {project.desc}
           </p>

@@ -137,7 +137,7 @@ export const experiences = [
     meta: "Apprenticeship · Bandung, West Java",
     points: [
       "Ranked 3rd out of 24 participants in bank bjb’s Management Trainee (MT) IT Program, achieving an outstanding final score of 92.56/100.",
-      "Developed BJB-CIRS as a team, a corporate prospecting platform with AI-powered company analysis and rule-based bank bjb product recommendations, using React, Flask, FastAPI, and AWS services.",
+      "Developed CIRS as a team, a corporate prospecting platform with AI-powered company analysis and rule-based bank bjb product recommendations, using React, Flask, FastAPI, and AWS services.",
     ],
   },
   {
@@ -229,7 +229,7 @@ export const projects = [
   },
   {
     featured: true,
-    title: "BJB-CIRS",
+    title: "CIRS",
     role: "Team Developer, bank bjb ITDP",
     period: "2025",
     desc: "Corporate prospecting platform that finds potential business clients around each branch, analyzes them with AI, and recommends the right bank bjb products with a rule-based engine.",
@@ -289,6 +289,30 @@ export const projects = [
       { key: "hrisArchitecture", label: "Architecture" },
     ],
   },
+  {
+    featured: true,
+    title: "LelangKu",
+    role: "Personal Project, Flutter Web",
+    period: "2026",
+    link: "https://lelangku.netlify.app/",
+    desc: "Web-based asset auction app where users browse property, vehicle, and electronics auctions, and admins manage the catalog from a dashboard.",
+    problem: [
+      "Auction listings for property, vehicles, and electronics are scattered, so comparing assets and schedules takes effort.",
+      "Admins need a simple way to keep the catalog up to date without touching code.",
+    ],
+    solution: [
+      "Asset auction web app built with Flutter and Dart (Material 3), running in the browser on any phone.",
+      "Two roles, User and Admin, with a demo JWT login and sessions stored in the browser.",
+      "Catalog with search and category filters, saved favorites, asset details with auction schedules, and auction registration.",
+      "Admin dashboard with summary stats, search, filters, and full asset management, including a web-compatible photo upload form.",
+      "Automated CI/CD deployment to Netlify. The live version runs in demo mode with sample data, and a Go REST API with PostgreSQL is designed as the production backend.",
+    ],
+    tags: ["Flutter", "Dart", "Material 3", "JWT", "Netlify CI/CD", "Go (planned API)"],
+    visuals: [
+      { key: "lelangkuScreens", label: "Screens" },
+      { key: "lelangkuArchitecture", label: "Architecture" },
+    ],
+  },
 ];
 
 export const skills = [
@@ -308,6 +332,7 @@ export const skills = [
       "Spring Boot",
       "PostgreSQL",
       "Docker",
+      "Flutter",
       "AWS",
     ],
   },

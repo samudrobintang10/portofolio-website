@@ -1,4 +1,4 @@
-// SVG visuals for the BJB-CIRS project. Company data shown is sample data.
+// SVG visuals for the CIRS project. Company data shown is sample data.
 const C = {
   navy: "#032A3B",
   blue: "#1F4E79",
@@ -60,7 +60,7 @@ function Sidebar({ active }) {
       <circle cx="28" cy="30" r="12" fill={C.white} />
       <path d="M21 33 q0 -8 7 -8 q5 0 6 5 q5 0 5 4 z" fill={C.blue} />
       <text x={48} y={35} fontFamily={SANS} fontWeight="800" fontSize="15" fill={C.white}>
-        bjb-cirs
+        cirs
       </text>
       {items.map((item, i) => (
         <g key={item}>
@@ -106,7 +106,7 @@ export function CirsAppMockup() {
     ["Distance from branch", "1,256 m"],
   ];
   return (
-    <svg viewBox="0 0 960 600" role="img" aria-label="BJB-CIRS profiling screen with geomapping and AI company analysis (sample data)" className="h-auto w-full">
+    <svg viewBox="0 0 960 600" role="img" aria-label="CIRS profiling screen with geomapping and AI company analysis (sample data)" className="h-auto w-full">
       <rect width="960" height="600" fill={C.page} />
       <Sidebar active="Profiling" />
       <text x={196} y={48} fontFamily={SANS} fontWeight="900" fontSize="22" fill={C.navy}>
@@ -228,7 +228,7 @@ const recommendations = [
 
 export function CirsRecommendationMockup() {
   return (
-    <svg viewBox="0 0 960 470" role="img" aria-label="BJB-CIRS rule-based product recommendation table (sample data)" className="h-auto w-full">
+    <svg viewBox="0 0 960 470" role="img" aria-label="CIRS rule-based product recommendation table (sample data)" className="h-auto w-full">
       <rect width="960" height="470" fill={C.page} />
       <Sidebar active="Prospecting" />
       <Card x={196} y={24} w={740} h={92} />
@@ -308,7 +308,7 @@ export function CirsArchitecture() {
   ];
 
   return (
-    <svg viewBox="0 0 1120 620" role="img" aria-label="BJB-CIRS AWS architecture" className="h-auto w-full">
+    <svg viewBox="0 0 1120 620" role="img" aria-label="CIRS AWS architecture" className="h-auto w-full">
       <defs>
         <marker id="cirs-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
           <path d="M0 0 L10 5 L0 10 z" fill={C.black} />
